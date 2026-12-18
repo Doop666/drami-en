@@ -12,3 +12,7 @@ Every claim here comes from a real request. Where a response was triggered with 
 [remux (drami.ai)](https://drami.ai/?utm_source=docs&utm_medium=referral&utm_campaign=drami_en) is our own service, and this site is maintained by the remux team. It is not an independent review site.
 
 remux serves Chinese models only. There is no GPT, Claude, or Gemini behind it, and the notes will not pretend otherwise. The setup steps apply to any compatible provider, so you can follow them with whichever service you already use.
+
+## Other sites
+
+Main site (Chinese, pitfalls and pricing): [dramiai.xyz](https://dramiai.xyz/). Error lookup (Chinese): [xiaopai.dpdns.org](https://xiaopai.dpdns.org/). Setup guides (Chinese): [remux.ccwu.cc](https://remux.ccwu.cc/). Content does not overlap between sites.
